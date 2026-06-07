@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chhay Menghuy - Portfolio</title>
+    <style>
+        * { 
+            box-sizing: border-box; 
+            margin: 0; 
+            padding: 0; 
+        }
+        body { 
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; 
+            line-height: 1.6; 
+            color: #1f2937;
+            background-color: #f9fafb;
+        }
+        a { text-decoration: none; color: inherit; }
+
+        .container { 
+            max-width: 1100px; 
+            margin: 0 auto; 
+            padding: 0 24px; 
+        }
+
+        nav { 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            padding: 40px 0; 
+        }
+        .logo { 
+            font-size: 1.5rem; 
+            font-weight: 800; 
+            color: #111827; 
+            letter-spacing: -0.5px;
+        }
+
+        .hero { 
+            display: flex; 
+            align-items: center; 
+            justify-content: space-between; 
+            padding: 60px 0 100px 0; 
+            gap: 60px; 
+        }
+        .hero-text { flex: 1.2; }
+        .hero-text h1 { 
+            font-size: 3.5rem; 
+            font-weight: 800; 
+            color: #111827; 
+            line-height: 1.1; 
+            margin-bottom: 16px; 
+            letter-spacing: -1px;
+        }
+        .hero-text h2 { 
+            font-size: 1.5rem; 
+            font-weight: 500; 
+            color: #4b5563; 
+            margin-bottom: 24px; 
+        }
+        .hero-text p { 
+            font-size: 1.125rem; 
+            color: #6b7280; 
+            margin-bottom: 40px; 
+            max-width: 540px; 
+        }
+        
+        .btn { 
+            display: inline-flex; 
+            align-items: center;
+            justify-content: center;
+            padding: 14px 32px; 
+            background-color: #2563eb;
+            color: white; 
+            border-radius: 8px; 
+            font-weight: 600; 
+            font-size: 1rem;
+            transition: all 0.2s ease; 
+            box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.2);
+        }
+        .btn:hover { 
+            background-color: #1d4ed8; 
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(37, 99, 235, 0.3);
+        }
+
+        .hero-image { 
+            flex: 1; 
+            display: flex; 
+            justify-content: flex-end; 
+        }
+        .hero-image img { 
+            width: 320px; 
+            height: 320px; 
+            border-radius: 50%; 
+            object-fit: cover; 
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1); 
+            border: 8px solid white; 
+        }
+
+        .skills-section { 
+            padding: 80px 0; 
+            border-top: 1px solid #e5e7eb;
+        }
+        .skills-section h3 { 
+            font-size: 2rem; 
+            font-weight: 700; 
+            color: #111827; 
+            margin-bottom: 40px; 
+            text-align: left; 
+        }
+
+        .skills-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+            gap: 30px; 
+        }
+        
+        .skill-category { 
+            background: white; 
+            padding: 30px; 
+            border-radius: 16px; 
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.03); 
+            border: 1px solid #f3f4f6; 
+            transition: transform 0.2s ease;
+        }
+        .skill-category:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05); 
+        }
+        .skill-category h4 { 
+            font-size: 1.25rem; 
+            color: #1f2937; 
+            margin-bottom: 20px; 
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .skill-tags { 
+            display: flex; 
+            flex-wrap: wrap; 
+            gap: 12px; 
+        }
+        .tag { 
+            background-color: #eff6ff; 
+            color: #1e40af; 
+            padding: 8px 16px; 
+            border-radius: 30px; 
+            font-size: 0.9rem; 
+            font-weight: 600; 
+            border: 1px solid #bfdbfe; 
+            transition: all 0.2s; 
+            cursor: default;
+        }
+        .tag:hover { 
+            background-color: #dbeafe; 
+            border-color: #93c5fd;
+        }
+
+        @media (max-width: 850px) {
+            .hero { 
+                flex-direction: column-reverse; 
+                text-align: center; 
+                padding: 40px 0 60px 0; 
+            }
+            .hero-image { justify-content: center; }
+            .hero-text h1 { font-size: 2.75rem; }
+            .hero-text p { margin: 0 auto 30px auto; }
+            .skills-section h3 { text-align: center; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="hero">
+            <div class="hero-text">
+                <h1>Hi, I'm Chhay Menghuy</h1>
+                <h2>Software Engineering Student & Developer</h2>
+                <p>I specialize in object-oriented programming, game mechanics, and creating dynamic web experiences. Always eager to build robust, scalable solutions.</p>
+                <a href="#contact" class="btn">Get in Touch</a>
+            </div>
+            <div class="hero-image">
+                <img src="images.jpg" alt="Profile Picture">
+            </div>
+        </header>
+
+        <section class="skills-section">
+            <h3>Technical Expertise</h3>
+            <div class="skills-grid">
+                
+                <div class="skill-category">
+                    <h4> Web Development</h4>
+                    <div class="skill-tags">
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Responsive UI</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h4> Software & Game Dev</h4>
+                    <div class="skill-tags">
+                        <span class="tag">C++ (OOP)</span>
+                        <span class="tag">Luau</span>
+                        <span class="tag">Roblox Studio</span>
+                        <span class="tag">System Design</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h4> Tools & Languages</h4>
+                    <div class="skill-tags">
+                        <span class="tag">Khmer (Native)</span>
+                        <span class="tag">English</span>
+                        <span class="tag">Git</span>
+                        <span class="tag">VS Code</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </div>
+</body>
+</html>
